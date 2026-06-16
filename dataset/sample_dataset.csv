@@ -1,0 +1,401 @@
+Age,Tenure_Months,Monthly_Charges,Support_Calls,Contract,Payment_Method,Churn
+56,54,57.72859652420726,0.0,Month-to-month,Mailed check,No
+69,58,20.259502438364656,6.0,One year,Mailed check,No
+46,67,106.83011070355869,9.0,One year,Bank transfer,No
+32,46,28.451700768068193,4.0,Two year,Credit card,No
+60,24,79.72780822554306,5.0,One year,Mailed check,Yes
+25,32,118.62569958668152,9.0,One year,Mailed check,Yes
+38,47,73.65906459873325,6.0,Two year,Electronic check,No
+56,23,112.40417591074332,4.0,One year,Bank transfer,No
+36,66,43.61165331174043,,Two year,Mailed check,Yes
+40,27,95.99554089375856,8.0,Two year,Bank transfer,Yes
+28,2,73.1265753973534,2.0,One year,Mailed check,No
+28,17,92.05160613914649,7.0,One year,Credit card,Yes
+41,33,26.234136251124145,1.0,Month-to-month,Credit card,Yes
+53,9,34.77390919062267,6.0,Two year,Mailed check,No
+57,43,33.311692858747826,1.0,Month-to-month,Credit card,No
+41,48,88.71655054033312,3.0,One year,Mailed check,Yes
+20,39,104.44406726336288,6.0,Month-to-month,Credit card,No
+39,42,94.96162320085874,2.0,Two year,Electronic check,No
+19,26,23.047215273359416,1.0,Month-to-month,Electronic check,No
+41,50,106.72149810747233,9.0,Two year,Electronic check,No
+61,25,55.414667079312544,6.0,One year,Bank transfer,No
+47,24,59.71638325040825,0.0,One year,Bank transfer,No
+55,13,30.48691665324809,7.0,Two year,Electronic check,Yes
+19,60,93.7405206093819,2.0,One year,Bank transfer,Yes
+38,7,38.228387847595805,1.0,One year,Credit card,No
+50,57,76.39650920188365,2.0,One year,Mailed check,No
+29,36,104.07099858779311,4.0,One year,Mailed check,No
+39,45,28.92043287120562,7.0,Two year,Mailed check,No
+61,20,73.53355640155235,9.0,Month-to-month,Electronic check,Yes
+42,65,43.32164115498012,6.0,Month-to-month,Bank transfer,Yes
+66,8,54.29268642782603,6.0,One year,Credit card,Yes
+44,16,67.39699414305562,6.0,Month-to-month,Credit card,Yes
+59,14,55.51043032793048,7.0,Month-to-month,Electronic check,Yes
+45,15,84.8822840291576,0.0,One year,Credit card,Yes
+33,66,67.95821017542502,3.0,One year,Credit card,No
+32,32,78.41994847141693,5.0,Month-to-month,Credit card,No
+64,63,93.68224753949129,8.0,Two year,Credit card,No
+68,51,75.77422659504374,1.0,One year,Bank transfer,No
+61,25,78.65354346607592,0.0,Two year,Credit card,No
+69,58,76.44585425226413,9.0,Month-to-month,Mailed check,No
+20,63,57.87726259512893,1.0,One year,Electronic check,No
+54,62,53.74468338719181,6.0,Two year,Bank transfer,Yes
+68,22,109.96473971450123,2.0,One year,Credit card,No
+24,58,80.75552222935728,9.0,Month-to-month,Bank transfer,No
+38,58,44.43531554646545,1.0,Two year,Credit card,No
+26,49,69.82476978489402,6.0,Month-to-month,Mailed check,Yes
+56,52,53.0348481280914,1.0,Month-to-month,Electronic check,No
+35,42,113.36918237598746,2.0,One year,Credit card,No
+21,70,20.753436313407473,6.0,Two year,Credit card,No
+42,15,42.53327977125282,3.0,Month-to-month,Credit card,Yes
+31,54,56.535681967405765,0.0,Month-to-month,Credit card,No
+67,60,68.78098008087379,4.0,Two year,Electronic check,No
+26,8,105.08175178361462,8.0,Month-to-month,Electronic check,Yes
+43,53,28.78876245401439,7.0,Month-to-month,Mailed check,No
+19,60,100.58648867411435,8.0,Two year,Electronic check,No
+37,5,25.565348935697536,9.0,Two year,Credit card,Yes
+45,68,104.23140352981817,8.0,Two year,Mailed check,Yes
+64,6,25.163547787451286,,Two year,Mailed check,Yes
+24,47,21.824248142836105,3.0,One year,Mailed check,No
+61,55,89.69614623664215,4.0,Two year,Credit card,Yes
+25,40,119.72555347683944,0.0,One year,Bank transfer,No
+64,52,109.66102629740207,0.0,One year,Credit card,No
+52,16,77.599841780566,2.0,One year,Electronic check,No
+31,13,111.73956130855316,7.0,Month-to-month,Electronic check,Yes
+34,30,20.53000063976054,1.0,One year,Credit card,No
+53,19,117.50671629451425,3.0,One year,Credit card,Yes
+67,17,69.07487792587844,1.0,Month-to-month,Mailed check,Yes
+57,63,92.28960966217757,4.0,Month-to-month,Credit card,No
+21,19,102.08614731533525,8.0,Month-to-month,Mailed check,Yes
+19,58,91.84572708365536,0.0,Two year,Electronic check,No
+23,55,73.50367320449105,4.0,Month-to-month,Mailed check,No
+59,62,67.6619484126412,8.0,Month-to-month,Credit card,Yes
+21,23,103.85825587026248,0.0,One year,Electronic check,No
+46,9,40.50775601494591,,Month-to-month,Bank transfer,Yes
+35,12,116.79940665042342,7.0,Two year,Mailed check,No
+43,1,91.09524788367483,3.0,Month-to-month,Electronic check,Yes
+61,58,39.95069273383197,9.0,Two year,Mailed check,Yes
+51,1,93.62471836984882,4.0,Month-to-month,Electronic check,No
+27,34,72.98400231811166,4.0,Month-to-month,Electronic check,No
+53,48,90.72300956444445,5.0,Month-to-month,Mailed check,No
+31,1,96.77795014428388,6.0,Month-to-month,Bank transfer,Yes
+48,16,28.729017958967546,7.0,Two year,Electronic check,Yes
+65,61,70.61039563593471,7.0,Two year,Electronic check,No
+32,64,113.20143422569342,1.0,One year,Electronic check,No
+25,63,52.064219215951425,8.0,Two year,Bank transfer,No
+31,69,79.38830975578989,6.0,Month-to-month,Bank transfer,No
+40,22,56.923048150989615,3.0,One year,Credit card,No
+57,67,65.42679722190996,3.0,One year,Mailed check,No
+38,26,74.86031179381533,7.0,One year,Bank transfer,Yes
+33,16,74.89219798889772,3.0,Month-to-month,Mailed check,Yes
+62,51,40.173046233023584,5.0,Two year,Credit card,No
+35,57,88.45715478798333,4.0,Month-to-month,Mailed check,Yes
+64,29,28.786811124265682,2.0,One year,Bank transfer,No
+41,69,33.88247734420204,9.0,Month-to-month,Mailed check,Yes
+43,47,20.27108994143297,1.0,Month-to-month,Bank transfer,No
+42,62,31.669606414168133,8.0,Two year,Mailed check,No
+62,69,67.31662010518923,,Two year,Bank transfer,No
+58,16,80.61018810558386,8.0,One year,Bank transfer,No
+46,48,99.42894499664625,0.0,Month-to-month,Mailed check,No
+32,39,30.669925011343608,9.0,Month-to-month,Credit card,Yes
+62,33,105.07274600164547,2.0,Two year,Electronic check,Yes
+18,23,94.59745255487181,,Month-to-month,Credit card,No
+42,10,60.85182929359169,5.0,Month-to-month,Mailed check,No
+24,69,113.29380670999547,4.0,Month-to-month,Credit card,No
+26,34,119.09294764573906,4.0,Two year,Bank transfer,No
+41,52,40.500181005323725,5.0,One year,Electronic check,Yes
+18,10,57.922858496380044,6.0,One year,Mailed check,Yes
+61,19,112.64494235897112,0.0,Month-to-month,Mailed check,No
+25,58,92.15965507512772,8.0,One year,Mailed check,Yes
+41,1,24.80946439640877,2.0,Two year,Electronic check,Yes
+28,69,98.1514481751415,3.0,Two year,Bank transfer,No
+68,4,102.79408871774919,9.0,One year,Mailed check,Yes
+34,16,95.05019247653135,0.0,One year,Credit card,No
+25,24,99.95371309195156,9.0,Month-to-month,Mailed check,Yes
+52,2,102.51326766927973,2.0,One year,Mailed check,No
+52,32,38.64049867881441,1.0,Month-to-month,Mailed check,No
+50,24,43.56917460649998,1.0,Month-to-month,Mailed check,No
+22,12,83.37585637201772,0.0,Two year,Bank transfer,No
+59,50,110.7866130462516,7.0,Two year,Credit card,Yes
+56,35,51.61965822964946,2.0,Two year,Bank transfer,No
+58,33,78.83066757950567,2.0,Two year,Credit card,Yes
+45,33,88.29820634171324,5.0,One year,Mailed check,Yes
+24,61,65.19486012990393,7.0,Two year,Electronic check,Yes
+26,51,91.3782454855326,8.0,One year,Bank transfer,Yes
+25,43,109.96674452921731,8.0,Two year,Electronic check,Yes
+29,12,82.41015441818377,3.0,One year,Bank transfer,No
+51,67,73.9781061914633,4.0,Month-to-month,Mailed check,No
+50,65,63.874467538833905,1.0,One year,Bank transfer,No
+65,33,77.74862709061257,8.0,One year,Mailed check,Yes
+40,40,55.53624518183959,7.0,Two year,Bank transfer,No
+41,43,59.14821102015019,2.0,One year,Mailed check,No
+54,44,73.1857479688174,8.0,Month-to-month,Mailed check,Yes
+52,29,26.661911239081697,2.0,Month-to-month,Credit card,No
+61,13,42.902539092479635,8.0,Two year,Mailed check,Yes
+57,12,74.2849310613409,1.0,Month-to-month,Credit card,No
+39,46,63.152814313644264,9.0,One year,Mailed check,Yes
+44,2,53.281578591248426,8.0,Month-to-month,Electronic check,Yes
+52,35,93.05491368093014,,Two year,Mailed check,Yes
+18,8,89.37176074033384,8.0,One year,Electronic check,Yes
+52,26,36.673075999338316,4.0,Two year,Electronic check,Yes
+54,34,107.86291153734382,1.0,One year,Mailed check,Yes
+64,7,69.54236264039656,7.0,Month-to-month,Electronic check,Yes
+31,68,94.14609111390455,5.0,Two year,Credit card,No
+20,58,77.31508492573886,7.0,Two year,Bank transfer,No
+18,29,119.76926159238432,,One year,Mailed check,No
+22,36,95.24031200388227,9.0,Two year,Electronic check,Yes
+43,21,90.69804612434591,1.0,One year,Mailed check,No
+31,36,97.8571939050751,5.0,One year,Credit card,No
+56,10,34.312798554846964,4.0,One year,Mailed check,No
+44,24,40.45445931694633,4.0,One year,Mailed check,No
+26,64,91.40640822236142,0.0,Month-to-month,Electronic check,No
+32,49,69.39814871308627,1.0,One year,Credit card,No
+32,36,95.46352918601166,7.0,Two year,Bank transfer,Yes
+43,24,30.291603074414503,2.0,Month-to-month,Bank transfer,No
+59,23,73.64813514845947,9.0,Two year,Electronic check,Yes
+30,62,57.88215655569157,2.0,Month-to-month,Mailed check,No
+68,37,65.70002192816784,7.0,One year,Electronic check,No
+49,12,80.39578720725126,7.0,Month-to-month,Electronic check,Yes
+56,55,70.22883474625301,1.0,Month-to-month,Electronic check,No
+66,13,73.98606371128366,7.0,Two year,Mailed check,Yes
+69,23,68.63574819956078,0.0,Two year,Credit card,Yes
+49,30,60.89551770854932,5.0,One year,Electronic check,No
+21,17,97.18819805982451,7.0,Month-to-month,Mailed check,Yes
+47,62,21.22030723180445,2.0,Month-to-month,Credit card,No
+54,13,79.84427012052271,,Month-to-month,Electronic check,No
+40,59,76.55083473229737,0.0,One year,Bank transfer,No
+56,19,91.61790747329522,8.0,One year,Credit card,Yes
+62,49,79.90293647773265,8.0,One year,Electronic check,Yes
+32,12,102.67988278090783,4.0,One year,Credit card,Yes
+60,61,115.90747945640278,9.0,One year,Credit card,Yes
+46,19,54.25242571785434,3.0,Two year,Credit card,No
+53,9,42.7350983029987,5.0,Month-to-month,Credit card,No
+30,71,62.35968624204829,6.0,Month-to-month,Credit card,No
+49,28,48.79296164757261,4.0,Month-to-month,Credit card,No
+24,52,81.49502631526545,9.0,Month-to-month,Electronic check,No
+68,16,111.18524088429648,8.0,Month-to-month,Bank transfer,Yes
+39,69,33.91161941430619,2.0,Month-to-month,Mailed check,No
+45,12,30.07946030158865,6.0,Month-to-month,Credit card,No
+19,25,45.60155318536622,9.0,Month-to-month,Mailed check,Yes
+59,52,92.60955860624007,9.0,Two year,Electronic check,No
+62,53,79.29629052588216,4.0,Month-to-month,Credit card,No
+23,23,30.22126642251996,6.0,Two year,Bank transfer,No
+45,16,111.87505222607464,1.0,One year,Mailed check,No
+45,57,99.00846371240867,3.0,Month-to-month,Credit card,No
+61,39,22.302260478763753,1.0,One year,Electronic check,No
+61,53,85.13672109882461,6.0,One year,Bank transfer,No
+37,42,97.1246668519738,1.0,One year,Mailed check,No
+47,58,57.4435369720422,0.0,Two year,Mailed check,No
+28,39,26.89215393672188,8.0,One year,Credit card,Yes
+45,14,27.732106548878726,0.0,One year,Bank transfer,No
+42,5,30.424696605180948,7.0,One year,Bank transfer,No
+56,35,104.04396319804229,1.0,Month-to-month,Bank transfer,No
+50,18,111.0686198255713,7.0,Month-to-month,Bank transfer,Yes
+18,9,32.28107818457338,2.0,Two year,Electronic check,No
+44,58,43.59060345950812,5.0,Two year,Bank transfer,No
+69,17,36.552051036728976,2.0,Month-to-month,Mailed check,No
+30,7,38.63208794941207,6.0,Two year,Mailed check,Yes
+58,46,103.7490789002492,9.0,Month-to-month,Electronic check,No
+20,13,53.214641265493896,8.0,One year,Mailed check,Yes
+56,40,51.144426404564115,1.0,One year,Mailed check,No
+23,42,42.73956208771126,4.0,Two year,Bank transfer,No
+25,9,80.78943937942587,5.0,Month-to-month,Mailed check,Yes
+44,50,57.93056983855488,3.0,Month-to-month,Electronic check,Yes
+26,27,94.42496518432888,3.0,Two year,Bank transfer,No
+54,66,40.55798083756375,3.0,Month-to-month,Credit card,No
+50,5,98.77898887144924,1.0,One year,Bank transfer,Yes
+68,29,80.3721531730139,3.0,Two year,Electronic check,No
+59,37,31.426730005568775,0.0,Two year,Bank transfer,No
+61,38,61.450458420362764,5.0,Month-to-month,Bank transfer,No
+41,8,106.3518140612957,0.0,Two year,Electronic check,No
+32,65,112.29602317984849,9.0,Month-to-month,Bank transfer,Yes
+49,17,66.57001223188132,5.0,Month-to-month,Electronic check,No
+49,71,68.08369780890735,0.0,Month-to-month,Electronic check,No
+41,45,111.84547249393012,5.0,Month-to-month,Credit card,No
+58,4,78.70682241365672,9.0,Month-to-month,Mailed check,Yes
+69,36,23.284667024343836,7.0,Two year,Mailed check,Yes
+66,70,111.27494628791288,1.0,One year,Bank transfer,No
+66,31,44.82264427571519,1.0,One year,Bank transfer,No
+69,19,77.76319540915472,3.0,Two year,Credit card,Yes
+29,61,36.55133174279738,2.0,Two year,Credit card,No
+56,54,23.3879160246595,3.0,One year,Credit card,No
+19,39,51.14731711327574,6.0,One year,Electronic check,No
+20,19,98.04957075460877,0.0,One year,Credit card,No
+66,39,47.758717262941815,,One year,Credit card,No
+54,67,42.009721408109705,2.0,One year,Bank transfer,No
+66,45,41.26807843412263,9.0,Month-to-month,Credit card,No
+34,13,71.51736824068126,6.0,Two year,Electronic check,Yes
+66,58,117.55413156827562,9.0,Month-to-month,Electronic check,Yes
+19,20,65.8988988017013,1.0,One year,Bank transfer,No
+19,61,75.73053688900478,1.0,One year,Credit card,No
+45,39,106.06320178907339,3.0,One year,Credit card,Yes
+40,1,73.50697189336586,0.0,Month-to-month,Electronic check,No
+54,3,38.446287141885605,2.0,Month-to-month,Credit card,Yes
+49,62,49.959591176647706,8.0,One year,Credit card,No
+50,63,50.99369262686109,6.0,Month-to-month,Credit card,No
+18,25,59.73181154575979,6.0,Month-to-month,Mailed check,Yes
+36,56,62.67889053367494,3.0,One year,Bank transfer,No
+19,33,99.97820220742695,,Month-to-month,Mailed check,No
+61,38,54.9386999049333,3.0,Two year,Bank transfer,Yes
+43,6,66.82318284413793,5.0,Two year,Electronic check,No
+49,58,82.49759870510522,2.0,Two year,Credit card,No
+23,44,57.77259474401693,0.0,Two year,Bank transfer,No
+49,45,103.65648132923329,7.0,One year,Mailed check,Yes
+21,32,78.74536042340743,4.0,One year,Credit card,Yes
+28,45,49.404467922097155,4.0,One year,Electronic check,No
+34,61,91.40591997898282,3.0,Two year,Bank transfer,No
+55,47,72.76477301447858,5.0,Two year,Bank transfer,No
+41,21,73.4455891257247,2.0,Month-to-month,Bank transfer,Yes
+22,36,68.1087948387586,8.0,Month-to-month,Credit card,Yes
+69,19,69.7011948821249,4.0,Two year,Mailed check,No
+51,20,96.53562810662406,2.0,Two year,Mailed check,Yes
+23,57,30.298147933131553,0.0,Two year,Bank transfer,No
+39,18,53.43628113104822,9.0,Two year,Electronic check,Yes
+28,47,27.55033638038892,5.0,Month-to-month,Electronic check,No
+65,49,95.32462207474508,1.0,Two year,Mailed check,No
+33,14,47.230185472029945,2.0,Month-to-month,Electronic check,Yes
+50,15,109.74304098188843,0.0,Two year,Mailed check,No
+26,31,72.65784666592938,8.0,Two year,Bank transfer,Yes
+23,1,100.0749771486121,7.0,Two year,Mailed check,No
+33,54,117.89314356159612,1.0,Month-to-month,Mailed check,Yes
+46,3,103.97888594565705,7.0,Month-to-month,Bank transfer,No
+20,16,106.69937600115234,8.0,One year,Electronic check,Yes
+37,57,60.79844953648447,0.0,Two year,Mailed check,No
+53,12,75.17225952593398,4.0,One year,Mailed check,No
+36,16,45.388856404330426,7.0,One year,Bank transfer,No
+43,24,39.611309969345285,,Month-to-month,Electronic check,No
+20,28,70.55078791060338,3.0,Month-to-month,Mailed check,No
+36,8,79.50489797004207,6.0,One year,Bank transfer,Yes
+37,36,53.9271245896191,2.0,Two year,Mailed check,Yes
+49,8,76.94435177635003,4.0,Month-to-month,Credit card,No
+24,58,108.7460482513503,7.0,Two year,Bank transfer,Yes
+69,60,75.6721584783366,9.0,Two year,Electronic check,Yes
+58,50,92.08130963105066,2.0,One year,Electronic check,No
+50,28,100.53149673579051,3.0,One year,Electronic check,Yes
+57,41,118.87287819554427,8.0,One year,Electronic check,Yes
+56,64,80.31974021769796,6.0,One year,Mailed check,Yes
+35,27,100.6850148962586,0.0,Month-to-month,Mailed check,Yes
+57,63,116.26493185548746,3.0,Month-to-month,Electronic check,No
+18,17,114.44097255772735,3.0,One year,Electronic check,Yes
+28,33,34.10818487777136,8.0,Month-to-month,Electronic check,Yes
+45,29,60.6392308273522,5.0,One year,Mailed check,Yes
+42,13,52.39900611067996,8.0,Two year,Electronic check,Yes
+67,46,28.692501495034932,5.0,Two year,Electronic check,No
+40,35,83.32407749109606,5.0,Two year,Credit card,Yes
+48,6,93.59046131960024,4.0,One year,Credit card,Yes
+47,69,104.81280954668836,4.0,Two year,Electronic check,Yes
+59,47,32.27768896627085,1.0,Month-to-month,Bank transfer,No
+52,25,107.64440758752939,7.0,Two year,Electronic check,Yes
+24,66,84.29255636142533,,Two year,Credit card,Yes
+33,10,90.39461351385094,0.0,Two year,Bank transfer,Yes
+43,56,111.06240035403039,7.0,Month-to-month,Bank transfer,Yes
+65,30,82.47612710432512,4.0,One year,Electronic check,Yes
+69,5,53.58658571498351,1.0,Month-to-month,Credit card,Yes
+66,33,102.51073314226598,1.0,One year,Credit card,No
+19,65,56.30592121950905,,One year,Bank transfer,Yes
+18,18,23.422811082052913,8.0,Two year,Electronic check,Yes
+65,49,103.06545065652497,0.0,One year,Mailed check,No
+29,11,54.51921448812756,5.0,Month-to-month,Mailed check,Yes
+22,26,97.38345232013403,8.0,Month-to-month,Credit card,No
+54,63,56.275789466594546,7.0,One year,Mailed check,Yes
+49,59,106.10680199747216,5.0,Two year,Credit card,No
+26,27,41.95105250809587,2.0,Two year,Credit card,No
+58,49,117.45472651988699,7.0,Month-to-month,Credit card,Yes
+52,33,97.97587747880308,8.0,Two year,Mailed check,Yes
+36,1,31.423792592039682,0.0,One year,Credit card,Yes
+65,21,76.57766199665605,8.0,One year,Bank transfer,No
+33,55,118.53673122417347,5.0,Month-to-month,Electronic check,No
+20,6,67.10654526938144,5.0,One year,Electronic check,No
+37,69,38.21071388215832,3.0,Month-to-month,Credit card,No
+41,5,68.47783671503461,0.0,One year,Electronic check,Yes
+50,3,71.24576558819216,9.0,Month-to-month,Mailed check,Yes
+41,53,94.16869442286655,7.0,Two year,Mailed check,No
+69,23,89.88458531609044,1.0,One year,Electronic check,No
+28,53,60.255004359698056,0.0,One year,Mailed check,No
+66,37,41.80231074940865,1.0,Month-to-month,Electronic check,No
+25,17,84.50541677693295,0.0,Month-to-month,Electronic check,No
+53,1,62.17039345532818,0.0,One year,Electronic check,No
+55,51,33.22762111253304,8.0,Month-to-month,Credit card,No
+57,45,110.05723012363856,0.0,One year,Electronic check,No
+37,4,89.12218576096544,3.0,Two year,Credit card,Yes
+52,62,88.31838564454814,9.0,Month-to-month,Electronic check,No
+65,65,102.25838759116739,5.0,One year,Electronic check,No
+42,32,72.96616786550811,6.0,Two year,Electronic check,No
+52,34,101.5054428402457,1.0,Two year,Mailed check,No
+42,39,69.80907535110057,5.0,One year,Credit card,Yes
+46,26,26.71753999157101,6.0,Month-to-month,Credit card,No
+35,34,60.524808802768874,9.0,One year,Electronic check,Yes
+63,54,69.74648939798905,9.0,Two year,Electronic check,No
+35,3,92.02025816322958,1.0,One year,Mailed check,No
+19,50,30.657873012867434,1.0,Month-to-month,Mailed check,No
+52,12,34.0018538660449,9.0,Two year,Mailed check,Yes
+33,65,46.368380263461646,6.0,One year,Credit card,No
+58,54,46.649839337088224,0.0,Month-to-month,Credit card,No
+53,5,93.21845784590624,7.0,Two year,Credit card,Yes
+50,57,45.073066056159774,2.0,Month-to-month,Electronic check,No
+21,17,83.30980633574475,5.0,Two year,Credit card,Yes
+50,47,69.42738501382715,8.0,One year,Bank transfer,Yes
+31,23,77.32943781794006,5.0,Month-to-month,Bank transfer,No
+38,14,103.81069631782958,8.0,Two year,Mailed check,Yes
+65,66,60.43815015490243,6.0,Month-to-month,Credit card,No
+37,51,97.09113770642705,8.0,Month-to-month,Bank transfer,Yes
+25,38,62.20360595506874,1.0,One year,Mailed check,No
+24,64,55.38713765612494,7.0,Month-to-month,Credit card,No
+20,38,115.86271773132205,7.0,Two year,Electronic check,Yes
+34,50,38.43709206789632,1.0,Two year,Bank transfer,No
+50,30,29.033696057760785,3.0,Two year,Electronic check,No
+65,51,97.09859255354785,6.0,Two year,Credit card,No
+29,63,26.824970535409157,3.0,One year,Bank transfer,No
+68,52,103.70789907030294,3.0,Month-to-month,Credit card,Yes
+39,38,63.71933963572435,5.0,One year,Electronic check,No
+39,30,111.5513677291914,9.0,Month-to-month,Bank transfer,No
+63,51,92.15328611219056,5.0,Month-to-month,Electronic check,Yes
+47,5,81.04046670079576,9.0,Month-to-month,Credit card,Yes
+55,29,114.93067970577657,2.0,One year,Credit card,Yes
+55,4,59.66493730520543,8.0,Month-to-month,Electronic check,Yes
+62,10,115.40869365396331,9.0,One year,Bank transfer,Yes
+68,56,33.500127742120696,1.0,Two year,Electronic check,No
+25,17,68.37549419324128,5.0,Two year,Credit card,Yes
+44,17,46.99112223921949,6.0,Month-to-month,Electronic check,No
+44,69,73.98427789081934,8.0,One year,Credit card,Yes
+51,34,36.20138778915846,2.0,Two year,Electronic check,No
+38,6,104.15296603100434,9.0,One year,Bank transfer,Yes
+47,53,104.64078493145573,2.0,One year,Bank transfer,No
+50,66,115.5236312723479,6.0,Month-to-month,Electronic check,Yes
+45,43,35.46721408832362,3.0,Two year,Electronic check,No
+64,23,82.33325509049908,,Month-to-month,Bank transfer,Yes
+50,55,67.42373087003696,6.0,Month-to-month,Credit card,No
+22,16,54.43837320442332,4.0,Two year,Bank transfer,No
+65,8,55.15401611342188,6.0,Two year,Credit card,Yes
+36,4,61.27935506067523,2.0,One year,Electronic check,Yes
+21,4,90.4925549688953,1.0,Two year,Electronic check,Yes
+52,56,79.82860582681546,5.0,One year,Credit card,Yes
+66,25,65.9681512761131,1.0,One year,Electronic check,No
+34,67,27.593341036962208,2.0,One year,Credit card,No
+61,67,27.77653440789571,5.0,Two year,Mailed check,No
+45,27,20.233939062577825,4.0,Month-to-month,Bank transfer,No
+47,32,116.76993882070865,7.0,One year,Mailed check,No
+46,50,20.525381855838493,8.0,Month-to-month,Credit card,No
+63,61,30.309374601374486,2.0,Month-to-month,Bank transfer,No
+23,51,51.45965568094109,9.0,Two year,Credit card,Yes
+52,19,100.74302518167612,2.0,Month-to-month,Bank transfer,No
+58,21,116.20987857641177,2.0,Month-to-month,Bank transfer,No
+54,5,99.00135587918561,5.0,Two year,Bank transfer,No
+41,42,89.05602324456406,,One year,Bank transfer,No
+46,61,72.13006674135694,6.0,Month-to-month,Credit card,No
+66,22,28.67052118621836,0.0,Two year,Bank transfer,Yes
+63,21,115.81707930039303,4.0,Month-to-month,Bank transfer,Yes
+48,70,95.83924139456815,9.0,Month-to-month,Mailed check,Yes
+52,1,83.89493853342618,7.0,One year,Electronic check,Yes
+50,5,95.90358455388498,3.0,Month-to-month,Electronic check,No
+69,12,92.41033292731386,4.0,Two year,Mailed check,No
+38,46,83.72315797894868,3.0,Month-to-month,Mailed check,No
+49,34,118.05768001799882,3.0,One year,Credit card,Yes
+40,49,110.33638126360249,7.0,One year,Credit card,Yes
+50,45,84.66649191171634,1.0,Two year,Credit card,Yes
+20,27,89.31752114569247,0.0,One year,Mailed check,No
+35,26,25.159580665870998,2.0,Month-to-month,Mailed check,No
+42,47,86.99174645500392,8.0,One year,Bank transfer,Yes
+59,56,24.41654377101002,3.0,Two year,Credit card,Yes
+48,63,78.8263756969931,9.0,One year,Credit card,No

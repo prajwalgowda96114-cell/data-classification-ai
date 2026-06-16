@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Classification AI Dashboard</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Chart.js for Model Comparison -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-brand">
+                <div class="brand-icon">
+                    <i class="fa-solid fa-brain-circuit"></i>
+                </div>
+                <h2>Classifier.AI</h2>
+            </div>
+            
+            <nav class="sidebar-menu">
+                <a href="#upload" class="menu-item active" data-tab="upload">
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                    <span>Dataset Upload</span>
+                </a>
+                <a href="#preprocess" class="menu-item disabled" id="nav-preprocess" data-tab="preprocess">
+                    <i class="fa-solid fa-sliders"></i>
+                    <span>Preprocessing</span>
+                </a>
+                <a href="#eda" class="menu-item disabled" id="nav-eda" data-tab="eda">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <span>Exploratory EDA</span>
+                </a>
+                <a href="#train" class="menu-item disabled" id="nav-train" data-tab="train">
+                    <i class="fa-solid fa-gears"></i>
+                    <span>Model Training</span>
+                </a>
+                <a href="#evaluate" class="menu-item disabled" id="nav-evaluate" data-tab="evaluate">
+                    <i class="fa-solid fa-square-poll-vertical"></i>
+                    <span>Evaluation</span>
+                </a>
+                <a href="#predict" class="menu-item disabled" id="nav-predict" data-tab="predict">
+                    <i class="fa-solid fa-bolt"></i>
+                    <span>Inference/Predict</span>
+                </a>
+            </nav>
+            
+            <div class="sidebar-footer">
+                <div class="status-indicator">
+                    <div class="status-dot red" id="status-dataset-dot"></div>
+                    <span id="status-dataset-text">No Dataset Loaded</span>
+                </div>
+                <div class="status-indicator">
+                    <div class="status-dot red" id="status-model-dot"></div>
+                    <span id="status-model-text">No Active Model</span>
+                </div>
+                <button class="btn btn-reset" id="btn-reset-app" title="Reset Application">
+                    <i class="fa-solid fa-arrows-rotate"></i> Reset All
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Dashboard Content Area -->
+        <main class="main-content">
+            <header class="top-header">
+                <div class="header-title-area">
+                    <span class="sub-title">Supervised Machine Learning Platform</span>
+                    <h1 id="page-title">Dataset Upload & Preview</h1>
+                </div>
+                <div class="user-profile">
+                    <div class="avatar"><i class="fa-solid fa-user-gear"></i></div>
+                    <div class="user-info">
+                        <span class="username">Developer Mode</span>
+                        <span class="role">Admin</span>
+                    </div>
+                </div>
+            </header>
+
+            <div class="tab-content-wrapper">
+                
+                <!-- TAB 1: DATASET UPLOAD -->
+                <section id="tab-upload" class="tab-panel active">
+                    <div class="dashboard-grid">
+                        <div class="card card-upload">
+                            <h3><i class="fa-solid fa-file-csv icon-gradient"></i> Upload Custom CSV</h3>
+                            <p class="card-desc">Select or drag & drop a structured CSV dataset to train classification models.</p>
+                            
+                            <div class="drop-zone" id="file-drop-zone">
+                                <i class="fa-solid fa-folder-open drop-icon"></i>
+                                <span class="drop-text">Drag & drop your CSV file here or <label for="csv-file-input" class="file-label">browse files</label></span>
+                                <input type="file" id="csv-file-input" accept=".csv" style="display: none;">
+                                <span class="file-info" id="selected-file-info"></span>
+                            </div>
+                            
+                            <div class="btn-group">
+                                <button class="btn btn-primary" id="btn-upload-file">
+                                    <i class="fa-solid fa-upload"></i> Process Dataset
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="card card-samples">
+                            <h3><i class="fa-solid fa-database icon-gradient"></i> Quick Start with Sample Data</h3>
+                            <p class="card-desc">No dataset? Instantly generate a standard benchmark dataset to try out all features.</p>
+                            
+                            <div class="sample-options">
+                                <div class="sample-card" data-type="churn">
+                                    <div class="sample-icon"><i class="fa-solid fa-users-slash"></i></div>
+                                    <div class="sample-meta">
+                                        <h4>Customer Churn</h4>
+                                        <span>400 rows • 7 columns • Binary</span>
+                                    </div>
+                                </div>
+                                <div class="sample-card" data-type="iris">
+                                    <div class="sample-icon"><i class="fa-solid fa-seedling"></i></div>
+                                    <div class="sample-meta">
+                                        <h4>Iris Flower</h4>
+                                        <span>150 rows • 5 columns • Multiclass</span>
+                                    </div>
+                                </div>
+                                <div class="sample-card" data-type="wine">
+                                    <div class="sample-icon"><i class="fa-solid fa-wine-glass-empty"></i></div>
+                                    <div class="sample-meta">
+                                        <h4>Wine Classification</h4>
+                                        <span>178 rows • 14 columns • Multiclass</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <button class="btn btn-secondary" id="btn-generate-sample">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i> Generate and Load
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Dataset Statistics & Info Panel (Hidden initially) -->
+                    <div class="card stats-panel hidden" id="dataset-stats-panel">
+                        <div class="panel-header">
+                            <h3><i class="fa-solid fa-circle-info icon-gradient"></i> Dataset Summary</h3>
+                            <div class="stats-pills">
+                                <span class="badge badge-indigo" id="badge-rows">0 Rows</span>
+                                <span class="badge badge-purple" id="badge-cols">0 Columns</span>
+                            </div>
+                        </div>
+                        
+                        <div class="stats-grid">
+                            <div class="table-container">
+                                <h4>Column Specifications</h4>
+                                <table class="data-table" id="columns-info-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Column Name</th>
+                                            <th>Data Type</th>
+                                            <th>Missing Values</th>
+                                            <th>Unique Categories</th>
+                                            <th>Value Samples</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <!-- Injected via JavaScript -->
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dataset Table Preview (Hidden initially) -->
+                    <div class="card preview-panel hidden" id="dataset-preview-panel">
+                        <h3><i class="fa-solid fa-table icon-gradient"></i> Data Preview (First 10 Rows)</h3>
+                        <div class="table-container preview-table-scroll">
+                            <table class="data-table" id="preview-table">
+                                <thead>
+                                    <!-- Headers injected via JavaScript -->
+                                </thead>
+                                <tbody>
+                                    <!-- Rows injected via JavaScript -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- TAB 2: DATA PREPROCESSING -->
+                <section id="tab-preprocess" class="tab-panel">
+                    <div class="dashboard-grid grid-preprocess">
+                        <!-- Column Settings Form -->
+                        <div class="card card-preprocess-settings">
+                            <h3><i class="fa-solid fa-sliders-h icon-gradient"></i> Preprocessing Settings</h3>
+                            <p class="card-desc">Define target label, select input features, and configure data transforms.</p>
+                            
+                            <form id="preprocess-form">
+                                <div class="form-group">
+                                    <label for="select-target-column" class="form-label">Target Column (label to predict)</label>
+                                    <select class="form-control" id="select-target-column">
+                                        <!-- Injected via JS -->
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <div class="features-header">
+                                        <label class="form-label">Feature Columns (inputs to model)</label>
+                                        <button type="button" class="btn-link" id="btn-select-all-features">Select All</button>
+                                    </div>
+                                    <div class="checkbox-list" id="features-checkbox-list">
+                                        <!-- Injected via JS -->
+                                    </div>
+                                </div>
+
+                                <div class="form-row">
+                                    <div class="form-group col-md-6">
+                                        <label for="select-impute-strategy" class="form-label">Missing Values Imputation</label>
+                                        <select class="form-control" id="select-impute-strategy">
+                                            <option value="mean">Mean (numerical fields only)</option>
+                                            <option value="median">Median (numerical fields only)</option>
+                                            <option value="mode">Most Frequent (categorical & numerical)</option>
+                                            <option value="drop">Drop Rows with Missing Data</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-group col-md-6">
+                                        <label for="select-scale-strategy" class="form-label">Numerical Scaling</label>
+                                        <select class="form-control" id="select-scale-strategy">
+                                            <option value="standard">Standard Scaler (Mean=0, Var=1)</option>
+                                            <option value="minmax">MinMax Scaler (Bound between 0 and 1)</option>
+                                            <option value="robust">Robust Scaler (Handles Outliers)</option>
+                                            <option value="none">No Scaling</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <button type="button" class="btn btn-primary btn-block" id="btn-run-preprocess">
+                                    <i class="fa-solid fa-play"></i> Apply Preprocessing Pipeline
+                                </button>
+                            </form>
+                        </div>
+
+                        <!-- Preprocessing Results -->
+                        <div class="card card-preprocess-results">
+                            <h3><i class="fa-solid fa-list-check icon-gradient"></i> Preprocessing Pipeline Summary</h3>
+                            <div class="empty-state" id="preprocess-results-empty">
+                                <i class="fa-solid fa-gears empty-icon"></i>
+                                <p>Configure preprocessing parameters and click "Apply Preprocessing Pipeline" to see statistics.</p>
+                            </div>
+                            
+                            <div class="preprocess-results-content hidden" id="preprocess-results-content">
+                                <div class="summary-pills">
+                                    <div class="summary-pill">
+                                        <span class="label">Rows Saved</span>
+                                        <span class="value" id="res-rows-count">0</span>
+                                    </div>
+                                    <div class="summary-pill">
+                                        <span class="label">Numeric Features</span>
+                                        <span class="value" id="res-num-count">0</span>
+                                    </div>
+                                    <div class="summary-pill">
+                                        <span class="label">Categorical Features</span>
+                                        <span class="value" id="res-cat-count">0</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="class-distribution-summary">
+                                    <h4>Target Variable Details: <code id="res-target-name">None</code></h4>
+                                    <p class="target-type-note">Categorical values will be mapped using Label Encoding.</p>
+                                    <div class="target-distribution-list" id="target-dist-list">
+                                        <!-- Injected via JS -->
+                                    </div>
+                                </div>
+
+                                <div class="features-summary">
+                                    <h4>Preprocessing Pipeline Details</h4>
+                                    <ul class="pipeline-steps">
+                                        <li><i class="fa-solid fa-circle-check text-success"></i> Numerical Imputation applied</li>
+                                        <li><i class="fa-solid fa-circle-check text-success"></i> Categorical Imputation (mode) applied</li>
+                                        <li><i class="fa-solid fa-circle-check text-success"></i> Categorical variables One-Hot Encoded dynamically</li>
+                                        <li id="step-scaler"><i class="fa-solid fa-circle-check text-success"></i> Standard Scaler enabled</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- TAB 3: EXPLORATORY DATA ANALYSIS (EDA) -->
+                <section id="tab-eda" class="tab-panel">
+                    <div class="card">
+                        <div class="eda-header">
+                            <div>
+                                <h3><i class="fa-solid fa-chart-line icon-gradient"></i> Exploratory Data Analysis Plots</h3>
+                                <p class="card-desc">Generate visual representations of feature correlation, class distributions, and distributions.</p>
+                            </div>
+                            <button class="btn btn-primary" id="btn-generate-eda">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i> Generate EDA Visualizations
+                            </button>
+                        </div>
+                        
+                        <div class="empty-state" id="eda-empty">
+                            <i class="fa-solid fa-image-portrait empty-icon"></i>
+                            <p>Click "Generate EDA Visualizations" to compile and render data distributions.</p>
+                        </div>
+                        
+                        <div class="eda-plots-grid hidden" id="eda-plots-grid">
+                            <div class="eda-plot-card">
+                                <h4>Target Class Distribution</h4>
+                                <div class="plot-img-container">
+                                    <img id="img-plot-class-dist" src="" alt="Class Distribution">
+                                </div>
+                                <p class="plot-desc">Visualizes target class distribution. Imbalanced target classes may require adjustments to model scoring.</p>
+                            </div>
+                            <div class="eda-plot-card" id="card-corr-matrix">
+                                <h4>Correlation Matrix Heatmap</h4>
+                                <div class="plot-img-container">
+                                    <img id="img-plot-corr" src="" alt="Correlation Matrix">
+                                </div>
+                                <p class="plot-desc">Indicates linear relationships between numeric variables. High correlation values (>0.8) denote redundant features.</p>
+                            </div>
+                            <div class="eda-plot-card" id="card-feat-dist">
+                                <h4>Numerical Feature Distribution</h4>
+                                <div class="plot-img-container">
+                                    <img id="img-plot-dist" src="" alt="Feature Distribution">
+                                </div>
+                                <p class="plot-desc">Details numerical distributions or separation of class variables across numeric columns.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- TAB 4: MODEL TRAINING -->
+                <section id="tab-train" class="tab-panel">
+                    <div class="dashboard-grid grid-train">
+                        <!-- Training Configuration Card -->
+                        <div class="card">
+                            <h3><i class="fa-solid fa-gear icon-gradient"></i> Model Configuration</h3>
+                            <p class="card-desc">Set validation splits and configure algorithm hyperparameters.</p>
+                            
+                            <form id="training-form">
+                                <div class="form-row">
+                                    <div class="form-group col-md-6">
+                                        <label for="input-test-size" class="form-label">Train-Test Split Ratio</label>
+                                        <div class="range-slider-container">
+                                            <input type="range" class="range-slider" id="input-test-size" min="0.1" max="0.5" step="0.05" value="0.2">
+                                            <span class="range-val" id="val-test-size">20% Test, 80% Train</span>
+                                        </div>
+                                    </div>
+                                    <div class="form-group col-md-6">
+                                        <label for="input-random-state" class="form-label">Random Seed State</label>
+                                        <input type="number" class="form-control" id="input-random-state" min="0" max="9999" value="42">
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="select-model-type" class="form-label">Classification Algorithm</label>
+                                    <select class="form-control" id="select-model-type">
+                                        <option value="logistic_regression">Logistic Regression (Linear Classification)</option>
+                                        <option value="decision_tree">Decision Tree Classifier (Tree Partitioning)</option>
+                                        <option value="knn">K-Nearest Neighbors (KNN Distance Clustering)</option>
+                                        <option value="naive_bayes">Naive Bayes Classifier (Probabilistic Model)</option>
+                                    </select>
+                                </div>
+
+                                <!-- Hyperparameter Containers (shown conditionally) -->
+                                <div class="hyperparameter-section">
+                                    <h4>Algorithm Hyperparameters</h4>
+                                    
+                                    <!-- Logistic Regression params -->
+                                    <div class="hyper-params-block" id="params-logistic_regression">
+                                        <div class="form-group">
+                                            <label for="lr-c" class="form-label">Regularization Strength (C) <span class="param-tip">Smaller is stronger regularization</span></label>
+                                            <input type="number" class="form-control" id="lr-c" min="0.001" max="100" step="0.1" value="1.0">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="lr-penalty" class="form-label">Penalty Type</label>
+                                            <select class="form-control" id="lr-penalty">
+                                                <option value="l2">L2 Regularization (Ridge)</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- Decision Tree params -->
+                                    <div class="hyper-params-block hidden" id="params-decision_tree">
+                                        <div class="form-group">
+                                            <label for="dt-max-depth" class="form-label">Maximum Tree Depth (Leave empty for Unlimited)</label>
+                                            <input type="number" class="form-control" id="dt-max-depth" min="1" max="50" placeholder="e.g. 5">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="dt-min-split" class="form-label">Minimum Samples Split</label>
+                                            <input type="number" class="form-control" id="dt-min-split" min="2" max="20" value="2">
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- KNN params -->
+                                    <div class="hyper-params-block hidden" id="params-knn">
+                                        <div class="form-group">
+                                            <label for="knn-neighbors" class="form-label">Number of Neighbors (K)</label>
+                                            <input type="number" class="form-control" id="knn-neighbors" min="1" max="25" value="5">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="knn-weights" class="form-label">Weight Method</label>
+                                            <select class="form-control" id="knn-weights">
+                                                <option value="uniform">Uniform (equal voting)</option>
+                                                <option value="distance">Distance (weighted by inverse distance)</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- Naive Bayes params -->
+                                    <div class="hyper-params-block hidden" id="params-naive_bayes">
+                                        <p class="param-tip">Gaussian Naive Bayes does not require explicit hyperparameters. Prior probabilities are computed directly from class sample frequencies.</p>
+                                    </div>
+                                </div>
+
+                                <button type="button" class="btn btn-primary btn-block btn-lg" id="btn-train-model">
+                                    <i class="fa-solid fa-dumbbell"></i> Train and Validate Model
+                                </button>
+                            </form>
+                        </div>
+
+                        <!-- Console Logs & Training Progress -->
+                        <div class="card card-console">
+                            <h3><i class="fa-solid fa-terminal icon-gradient"></i> Execution Console</h3>
+                            <div class="console-box" id="train-console">
+                                <div class="console-line system-line">[SYSTEM] Ready to train. Please configure settings and execute.</div>
+                            </div>
+                            
+                            <div class="training-loader-wrapper hidden" id="training-loader">
+                                <div class="spinner"></div>
+                                <span class="loader-text">Fitting model and computing cross evaluations...</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- TAB 5: MODEL EVALUATION -->
+                <section id="tab-evaluate" class="tab-panel">
+                    <div class="evaluation-summary-grid">
+                        <div class="metric-card bg-gradient-blue">
+                            <div class="metric-info">
+                                <span class="metric-title">Accuracy</span>
+                                <h3 class="metric-val" id="metric-accuracy">0.00%</h3>
+                            </div>
+                            <div class="metric-icon"><i class="fa-solid fa-bullseye"></i></div>
+                        </div>
+                        <div class="metric-card bg-gradient-purple">
+                            <div class="metric-info">
+                                <span class="metric-title">Precision</span>
+                                <h3 class="metric-val" id="metric-precision">0.00%</h3>
+                            </div>
+                            <div class="metric-icon"><i class="fa-solid fa-crosshair"></i></div>
+                        </div>
+                        <div class="metric-card bg-gradient-indigo">
+                            <div class="metric-info">
+                                <span class="metric-title">Recall</span>
+                                <h3 class="metric-val" id="metric-recall">0.00%</h3>
+                            </div>
+                            <div class="metric-icon"><i class="fa-solid fa-flag"></i></div>
+                        </div>
+                        <div class="metric-card bg-gradient-pink">
+                            <div class="metric-info">
+                                <span class="metric-title">F1-Score</span>
+                                <h3 class="metric-val" id="metric-f1">0.00%</h3>
+                            </div>
+                            <div class="metric-icon"><i class="fa-solid fa-chart-pie"></i></div>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-grid grid-eval-plots">
+                        <!-- Confusion Matrix Heatmap -->
+                        <div class="card">
+                            <h3><i class="fa-solid fa-table-cells icon-gradient"></i> Confusion Matrix Heatmap</h3>
+                            <p class="card-desc">Shows counts of actual vs. predicted labels. Correct predictions are on the diagonal.</p>
+                            <div class="plot-img-container fit-plot">
+                                <img id="img-eval-confusion" src="" alt="Confusion Matrix Heatmap">
+                            </div>
+                        </div>
+
+                        <!-- Feature Importance / Coefficient Analysis -->
+                        <div class="card" id="card-eval-importance">
+                            <h3><i class="fa-solid fa-ranking-star icon-gradient"></i> Feature Importance Analysis</h3>
+                            <p class="card-desc">Ranked feature impact on final classification outcomes.</p>
+                            <div class="plot-img-container fit-plot" id="importance-container">
+                                <img id="img-eval-importance" src="" alt="Feature Importance Plot">
+                            </div>
+                            <div class="empty-state hidden" id="importance-empty">
+                                <i class="fa-solid fa-ban empty-icon"></i>
+                                <p>Feature importance or coefficients are not applicable for this model algorithm (e.g. Naive Bayes).</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-grid grid-report-comparison">
+                        <!-- Classification Text Report -->
+                        <div class="card">
+                            <h3><i class="fa-solid fa-file-invoice icon-gradient"></i> Classification Report</h3>
+                            <p class="card-desc">Detailed precision, recall, and f1 breakdowns for individual target categories.</p>
+                            <pre class="report-box" id="classification-report-text">
+                            </pre>
+                        </div>
+
+                        <!-- Model Comparison Dashboard -->
+                        <div class="card">
+                            <h3><i class="fa-solid fa-chart-bar icon-gradient"></i> Algorithm Comparison</h3>
+                            <p class="card-desc">Accuracies of different models trained in the current session.</p>
+                            <div class="comparison-chart-container">
+                                <canvas id="model-comparison-canvas"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- TAB 6: INFERENCE / PREDICTION -->
+                <section id="tab-predict" class="tab-panel">
+                    <div class="dashboard-grid grid-predict">
+                        <!-- Interactive Input Form -->
+                        <div class="card">
+                            <h3><i class="fa-solid fa-square-poll-horizontal icon-gradient"></i> Live Test Parameters</h3>
+                            <p class="card-desc">Fill in values for the features used to train the active model to calculate prediction results.</p>
+                            
+                            <form id="prediction-inputs-form">
+                                <div class="prediction-fields-container" id="prediction-form-fields">
+                                    <!-- Form fields dynamically generated here -->
+                                </div>
+                                <button type="button" class="btn btn-primary btn-block btn-lg" id="btn-run-prediction">
+                                    <i class="fa-solid fa-play"></i> Compute Prediction Model
+                                </button>
+                            </form>
+                        </div>
+
+                        <!-- Prediction Outcome Cards -->
+                        <div class="card card-prediction-output">
+                            <h3><i class="fa-solid fa-square-check icon-gradient"></i> Prediction Results</h3>
+                            
+                            <div class="empty-state" id="predict-results-empty">
+                                <i class="fa-solid fa-circle-question empty-icon"></i>
+                                <p>Provide inputs and run prediction to see the classification and confidence scores.</p>
+                            </div>
+
+                            <div class="prediction-results-content hidden" id="predict-results-content">
+                                <div class="prediction-outcome-header">
+                                    <span class="outcome-label">Predicted Class</span>
+                                    <div class="predicted-badge" id="res-predict-class">Class</div>
+                                    
+                                    <span class="confidence-label">Model Confidence</span>
+                                    <div class="confidence-score-wrapper">
+                                        <h3 class="confidence-pct" id="res-predict-confidence">0.00%</h3>
+                                        <div class="progress-bar-bg">
+                                            <div class="progress-bar-fill" id="res-predict-confidence-bar"></div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="prediction-probabilities">
+                                    <h4>Class Probabilities Breakdown</h4>
+                                    <div class="probabilities-list" id="res-predict-probabilities-list">
+                                        <!-- Injected via JS -->
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </main>
+    </div>
+
+    <!-- Alert / Toast Container for Notifications -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- Main Controller JS -->
+    <script src="/static/js/main.js"></script>
+</body>
+</html>
